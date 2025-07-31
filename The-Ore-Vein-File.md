@@ -1,0 +1,1 @@
+The following will cover all the fields for a large ore vein object, and whether they are required or not.
