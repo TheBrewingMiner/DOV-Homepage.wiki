@@ -7,7 +7,7 @@ Ore vein files will go into the normal "worldgen" folder in the subdirectory "or
 
 <img width="417" height="199" alt="FS1" src="https://github.com/user-attachments/assets/a3da77ee-d5fb-40af-933d-b945b6d276ed" />
 
-Which means anywhere in paths such as \<Pack Name\>/data/\<namespace\>/worldgen/ore_vein/* will be parsed for ore veins.
+Which means anywhere in paths such as ```<Pack Name>/data/<namespace>/worldgen/ore_vein/*``` will be parsed for ore veins.
 This includes subpaths, as shown below:
 
 <img width="359" height="89" alt="FS2" src="https://github.com/user-attachments/assets/e9ddab4e-338e-49c7-8ea2-1b81b57ef208" />
@@ -20,12 +20,12 @@ The global config is for more technical use. While you _can_ put more than one c
 
 That is, it should **ALWAYS** be under the "dynamic_veins" namespace and **ALWAYS** be named "settings." Otherwise, you may experience unexpected results!
 
-Again, that is \<Pack Name\>/data/dynamic_veins/config/vein_settings/settings.json.
+Again, that is ```<Pack Name>/data/dynamic_veins/config/vein_settings/settings.json```.
 
 Yes, it is quite a verbose path for just one file to exist in. That is intentional and by design. It is intended to promote conscious use of the path.
 
 ## Pack Priority
 
-Datapacks are enabled with priority systems. If a file exists with the same namespace and path as another, the one loaded with higher priority will be the one to load, leaving the other one ignored. This is the reason why the configs should always be in the same namespace and path with the same name, and is integral to using the correct config per world.
+Datapacks are enabled with a priority system. If a file exists with the same namespace and path as another, the one loaded with higher priority will be the one to load, leaving the other one ignored. This is the reason why the configs should always be in the same namespace and path with the same name, and is integral to using the correct config per world.
 
 
