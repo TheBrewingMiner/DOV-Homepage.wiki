@@ -36,6 +36,6 @@ The debugging statements themselves are not optimized for general use, and desig
 The debug field is optional, and defaults to what is shown above. In addition, each individual field is optional and defaults to false.
 
 When set to true:  
-- ```height_range```: Prints the height range of the vein being placed that the system finds. Prints for _every_ block that a vein qualifies for.
+- ```height_range```: Prints the height range of the vein being placed that the system finds (See Min/Max Y page). Prints for _every_ block that a vein qualifies for.
 - ```shuffled_list```: Prints the shuffled vein list and settings information (vanilla veins and their priority), as well as the values used for the shuffling seed.
 - ```vein_success```: Prints a success message for _every_ vein block placed, as well as the position of the success.
