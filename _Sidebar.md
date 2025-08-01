@@ -6,6 +6,7 @@
   - [Ore Veins](https://github.com/TheBrewingMiner/DOV-Homepage/wiki/Folder-Structure#1-ore-veins)
   - [Global Config](https://github.com/TheBrewingMiner/DOV-Homepage/wiki/Folder-Structure#2-global-config)
   - [Pack Priority](https://github.com/TheBrewingMiner/DOV-Homepage/wiki/Folder-Structure#pack-priority)
+  - [Noise Settings](https://github.com/TheBrewingMiner/DOV-Homepage/wiki/Folder-Structure#noise-settings)
 
 # [The Ore Vein File](https://github.com/TheBrewingMiner/DOV-Homepage/wiki/The-Ore-Vein-File)
   - [Config](https://github.com/TheBrewingMiner/DOV-Homepage/wiki/The-Ore-Vein-File#config)
