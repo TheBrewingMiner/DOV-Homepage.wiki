@@ -21,3 +21,8 @@
   - [Basic Condition Types](https://github.com/TheBrewingMiner/DOV-Homepage/wiki/Conditions#basic-condition-types)
   - [Combining Conditions](https://github.com/TheBrewingMiner/DOV-Homepage/wiki/Conditions#combining-conditions)
     - [Nested Conditions Example](https://github.com/TheBrewingMiner/DOV-Homepage/wiki/Conditions#nested-conditions-example)
+
+# [Min/Max Y](https://github.com/TheBrewingMiner/DOV-Homepage/wiki/Min-Max-Y)
+  - ["Generation Height Range"](https://github.com/TheBrewingMiner/DOV-Homepage/wiki/Min-Max-Y#generation-height-range)
+    - [Nested Height Ranges](https://github.com/TheBrewingMiner/DOV-Homepage/wiki/Min-Max-Y#nested-height-ranges)
+  - [Implications](https://github.com/TheBrewingMiner/DOV-Homepage/wiki/Min-Max-Y#implications) 
