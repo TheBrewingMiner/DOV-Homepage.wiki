@@ -29,3 +29,8 @@ Yes, it is quite a verbose path for just one file to exist in. That is intention
 Datapacks are enabled with a priority system. If a file exists with the same namespace and path as another, the one loaded with higher priority will be the one to load, leaving the other one ignored. This is the reason why the configs should always be in the same namespace and path with the same name, and is integral to using the correct config per world.
 
 
+## Noise Settings
+
+Ore veins, by default, are only enabled in the ```noise_settings``` file for the Overworld, and disabled for the Nether and End. If you make veins that are meant to generate in any of these dimensions, you must also set ```ore_veins_enabled``` to true in the respective ```noise_settings``` file. This includes any custom dimension that uses and is compatible with vanilla Minecraft's worldgen pipeline.
+
+
