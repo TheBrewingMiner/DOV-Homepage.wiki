@@ -12,9 +12,9 @@ The following will cover all the fields for a large ore vein object, and whether
 
 - ```vein_toggle```: _Optional_, defaults to ```noise_router```'s vein toggle and threshold of [-1, 1]. Used to determine which vein is "active" at a position. **See "Density Function Arguments."**
 
-- ```vein_ridged```: _Optional_, defaults to ```noise_router```'s vein ridged and threshold of [-1, 1]. Used to shape the vein. **See "Density Function Arguments."**
+- ```vein_ridged```: _Optional_, defaults to ```noise_router```'s ```vein_ridged```. Used to shape the vein. Takes a density function, either referenced or inlined.
 
-- ```vein_gap```: _Optional_, defaults to ```noise_router```'s vein gap and threshold of [-1, 1]. Used to create gaps between the ores (place ```filler_block```). **See "Density Function Arguments."**
+- ```vein_gap```: _Optional_, defaults to ```noise_router```'s ```vein_gap```. Used to create gaps between the ores (place ```filler_block```). Takes a density function, either referenced or inlined.
 
 - ```vein_settings```: _Optional_; Defaults shown below. This is used to tune the constants of the vein computation for making decisions of what block to place.
     - ```min_ore_richness```: _Optional_, defaults to 0.1. The minimum chance of ```ore``` placing when eligible.
@@ -31,14 +31,18 @@ The following will cover all the fields for a large ore vein object, and whether
 
 ## Density Function Arguments
 
-The fields ```vein_toggle```, ```vein_ridged```, and ```vein_gap``` all can take either a density function (either referenced or inlined) or a "density threshold" object. If provided with a density function, it will default to a density threshold object (see below) with an input of the density function and thresholds [-1, 1].
+The fields ```vein_toggle```, ```vein_ridged```, and ```vein_gap``` all can take either a density function (either referenced or inlined) or a "density threshold" object. If provided with a density function, it will default to a density threshold object (see below) with the provided density function as input and thresholds [-1, 1].
+
+Despite the fact that ```vein_ridged``` and ```vein_gap``` _can_ take a density threshold and is treated internally as such, it is actually unnecessary. Truthfully, only a density function will suffice for those two fields. They are only used for shaping the vein, and the thresholds are completely unnecessary for those fields.
+
+The thresholds _are_ necessary for ```vein_toggle```, since this field is tested according to the thresholds to determine if the vein is allowed to generate at a position.
 
 The format of a density threshold object is:  
 ```
 {  
     "input": <A density function (referenced or inline)>. If none is provided, it will be null*.
-    "min_threshold": The minimum inclusive threshold for this object. Defaults to negative infinity.
-    "max_threshold": The maximum inclusive threshold for this object. Defaults to positive infinity.
+    "min_threshold": Optional; defaults to negative infinity. The minimum inclusive threshold for this object.
+    "max_threshold": Optional; defaults to positive infinity. The maximum inclusive threshold for this object.
 }
 ```
 
