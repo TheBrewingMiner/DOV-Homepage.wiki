@@ -1,5 +1,5 @@
-## Welcome to the wiki for Dynamic Ore Veins!
-Dynamic Ore Veins is a Minecraft mod that exposes the large ore vein generation of 1.18+ Minecraft via datapacks.
+# Welcome to the wiki for Dynamic Ore Veins!
+Dynamic Ore Veins (DOV) is a Minecraft mod that exposes the large ore vein generation of 1.18+ Minecraft via datapacks.
 Datapacks formed with this mod should always be independent of mod loader.
 
 ## Prerequisites
