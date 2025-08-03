@@ -203,7 +203,7 @@ Inverses the success/failure of the condition specified within this operation. I
 }
 ```
 
-Example: The vein should not generate within the height range [20, 22]/
+Example: The vein should not generate within the height range [20, 22].
 ```
 {
     "type": "dynamic_veins:not",
