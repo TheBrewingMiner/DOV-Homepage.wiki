@@ -46,7 +46,7 @@ Whitelists a specific biome or biomes the vein is allowed to generate in. Expect
 ```
 {
     "type": "dynamic_veins:biome",
-    "biomes": <biome>
+    "biomes": <biome or [list of biomes]>
 
 }
 ```
